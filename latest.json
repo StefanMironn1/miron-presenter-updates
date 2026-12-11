@@ -2,15 +2,15 @@
   "product": "miron-presenter",
   "channel": "stable",
   "platform": "any",
-  "version": "2.6.6",
-  "url": "https://github.com/StefanMironn1/miron-presenter-updates/releases/download/v2.6.6/miron-presenter-2.6.6.mpupdate",
-  "sha256": "f761a23b5f20041af0222d17a0e9b609b882207b2a9e8ab08fd5d6268ec627b2",
-  "size": 38127854,
-  "notes": "Fereastra Traducere live afișează corect alegerea limbilor, câmpurile Azure și butoanele microfonului.",
-  "published": "2026-12-11T10:21:03.382Z",
-  "expires": "2027-04-10T10:21:03.382Z",
+  "version": "2.6.7",
+  "url": "https://github.com/StefanMironn1/miron-presenter-updates/releases/download/v2.6.7/miron-presenter-2.6.7.mpupdate",
+  "sha256": "27ff70272b5463e4ac669960c7bd82bff41b8a1e58dd15e29d51c64f18639635",
+  "size": 38140167,
+  "notes": "Subtitrări finale pentru predică, detectare experimentală română-greacă și afișarea versetelor după referința rostită.",
+  "published": "2026-12-11T11:24:44.238Z",
+  "expires": "2027-04-10T11:24:44.238Z",
   "signature": {
     "keyId": "mp-2026-12",
-    "value": "+riPWRio2GVrECsgMK7rkmJEhnTMJ0P5inzSfXLAgNBRCXenufjkQ4DBAgRdFbDE6pdvkimD+Sdh6Wtf0BSRAA=="
+    "value": "85vCIw5BR5omuOngYp/LqwP4rE/MSll4gah4p05KNBws4iE/VBUqUbhusLJ9wtmINkAjqpA9cB6HMRIxuXvdCw=="
   }
 }

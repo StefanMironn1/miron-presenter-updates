@@ -2,15 +2,15 @@
   "product": "miron-presenter",
   "channel": "stable",
   "platform": "any",
-  "version": "2.6.7",
-  "url": "https://github.com/StefanMironn1/miron-presenter-updates/releases/download/v2.6.7/miron-presenter-2.6.7.mpupdate",
-  "sha256": "27ff70272b5463e4ac669960c7bd82bff41b8a1e58dd15e29d51c64f18639635",
-  "size": 38140167,
-  "notes": "Subtitrări finale pentru predică, detectare experimentală română-greacă și afișarea versetelor după referința rostită.",
-  "published": "2026-12-11T11:24:44.238Z",
-  "expires": "2027-04-10T11:24:44.238Z",
+  "version": "2.6.8",
+  "url": "https://github.com/StefanMironn1/miron-presenter-updates/releases/download/v2.6.8/miron-presenter-2.6.8.mpupdate",
+  "sha256": "b67341f8a87f5d3b7a37cc766ccc0424b713cdea7be1068cabf570da39780a68",
+  "size": 38149980,
+  "notes": "Versete din citate în română și greacă, confirmare la potriviri incerte și până la trei rânduri de subtitrare pe limbă.",
+  "published": "2026-12-11T11:47:15.335Z",
+  "expires": "2027-04-10T11:47:15.335Z",
   "signature": {
     "keyId": "mp-2026-12",
-    "value": "85vCIw5BR5omuOngYp/LqwP4rE/MSll4gah4p05KNBws4iE/VBUqUbhusLJ9wtmINkAjqpA9cB6HMRIxuXvdCw=="
+    "value": "OFHFSaTGx37V2EaS5lZ9ieDVkJSIv9SaBdQjgjdEz1IoOPPrDj6gzO4eYzgAiaYUexTRnq08R1NxDTJpirrECA=="
   }
 }
